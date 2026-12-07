@@ -63,6 +63,16 @@
    "title": "Knudrisgade 47, 1.tv., 8000 Aarhus C",
    "washer": false
   },
+  "https://vidarejendomme.dk/lejebolig/regenburgsgade-15-st-1-8000-aarhus/": {
+   "applied": null,
+   "area": "Aarhus C",
+   "dishwasher": true,
+   "found": "2026-12-07T16:02+00:00",
+   "mail_to": null,
+   "site": "Vidar Ejendomme",
+   "title": "regenburgsgade 15 st 1 8000 aarhus",
+   "washer": false
+  },
   "https://vidarejendomme.dk/lejebolig/regenburgsgade-21-1-tv-8000-aarhus/": {
    "applied": null,
    "area": "Aarhus C",
@@ -81,6 +91,16 @@
    "mail_to": null,
    "site": "Vidar Ejendomme",
    "title": "Silkeborgvej 78, 3. tv., 8000 Aarhus C",
+   "washer": false
+  },
+  "https://vidarejendomme.dk/lejebolig/silkeborgvej-82-kld-th-8000-aarhus-c-2/": {
+   "applied": null,
+   "area": "Aarhus C",
+   "dishwasher": true,
+   "found": "2026-12-07T16:02+00:00",
+   "mail_to": null,
+   "site": "Vidar Ejendomme",
+   "title": "Silkeborgvej 82, kl. th. 8000 Aarhus C",
    "washer": false
   },
   "https://www.laros.dk/ledige-lejemal/ceresbyen-7c-st-aarhus-c-3221": {
@@ -182,6 +202,16 @@
    "site": "Laros",
    "title": "Søndre Ringgade 11, 2. th. 8000 Aarhus C",
    "washer": false
+  },
+  "https://www.laros.dk/ledige-lejemal/thomas-nielsens-gade-3-st-tv-aarhus-c-3241": {
+   "applied": null,
+   "area": "Aarhus C",
+   "dishwasher": true,
+   "found": "2026-12-07T16:02+00:00",
+   "mail_to": "info@laros.dk",
+   "site": "Laros",
+   "title": "Thomas Nielsens Gade 3, st. tv. 8000 Aarhus C",
+   "washer": true
   }
  },
  "seen": {
@@ -405,14 +435,17 @@
   "https://vidarejendomme.dk/lejebolig/olof-palmes-alle-9m-st-8200-aarhus-n/": "2026-11-05T18:13+00:00",
   "https://vidarejendomme.dk/lejebolig/olof-palmes-alle-9p-2-mf-8200-aarhus-n/": "2026-10-20T13:03+00:00",
   "https://vidarejendomme.dk/lejebolig/olof-palmes-alle-9u-2-tv-8200-aarhus-n/": "2026-10-17T18:40+00:00",
+  "https://vidarejendomme.dk/lejebolig/regenburgsgade-15-st-1-8000-aarhus/": "2026-12-07T16:02+00:00",
   "https://vidarejendomme.dk/lejebolig/regenburgsgade-21-1-tv-8000-aarhus/": "2026-11-13T15:30+00:00",
   "https://vidarejendomme.dk/lejebolig/roennevangen-77-8471-sabro-2/": "2026-11-12T19:12+00:00",
   "https://vidarejendomme.dk/lejebolig/rosenkrantzgade-24-1-sal-8000-aarhus-c/": "2026-11-06T18:39+00:00",
   "https://vidarejendomme.dk/lejebolig/silkeborgvej-70-3-tv-8000-aarhus-c/": "2026-10-19T14:33+00:00",
   "https://vidarejendomme.dk/lejebolig/silkeborgvej-78-3-tv-8000-aarhus-c-2/": "2026-11-20T15:21+00:00",
   "https://vidarejendomme.dk/lejebolig/silkeborgvej-78-st-th-8000-aarhus-c-2/": "2026-11-13T15:30+00:00",
+  "https://vidarejendomme.dk/lejebolig/silkeborgvej-82-kld-th-8000-aarhus-c-2/": "2026-12-07T16:02+00:00",
   "https://vidarejendomme.dk/lejebolig/stenvej-48-8270-hoejbjerg/": "2026-10-19T14:33+00:00",
   "https://vidarejendomme.dk/lejebolig/valdemarsgade-28b-8000-aarhus-c/": "2026-10-28T13:53+00:00",
+  "https://vidarejendomme.dk/lejebolig/vestergaardsvej-20-1-mf-8260-viby/": "2026-12-07T16:02+00:00",
   "https://vidarejendomme.dk/lejebolig/vestergaardsvej-20-st-th-8260-viby-2/": "2026-11-16T19:46+00:00",
   "https://www.delinde.dk/bolig/1-vaer-amaliegade-23-1-3-8000-aarhus-c": "2026-11-09T16:37+00:00",
   "https://www.delinde.dk/bolig/1-vaerelses-amaliegade-23-3-4-8000-aarhus-c": "2026-10-17T18:40+00:00",
@@ -477,7 +510,9 @@
   "https://www.heimstaden.dk/lejebolig/engsoevej-206-2-mf-8240-risskov-aarhus/": "2026-10-17T18:40+00:00",
   "https://www.heimstaden.dk/lejebolig/engsoevej-210-3-mf-8240-risskov-aarhus/": "2026-10-17T18:40+00:00",
   "https://www.heimstaden.dk/lejebolig/engsoevej-218-1-tv-8240-risskov-aarhus/": "2026-11-13T15:30+00:00",
+  "https://www.heimstaden.dk/lejebolig/engsoevej-218-4-mf-8240-risskov-aarhus/": "2026-12-07T16:02+00:00",
   "https://www.heimstaden.dk/lejebolig/engsoevej-220-2-2-8240-risskov-aarhus/": "2026-11-02T19:25+00:00",
+  "https://www.heimstaden.dk/lejebolig/engsoevej-226-2-th-8240-risskov-aarhus/": "2026-12-07T16:02+00:00",
   "https://www.heimstaden.dk/lejebolig/kappelvaenget-12-1-28-8210-aarhus-v/": "2026-12-04T19:01+00:00",
   "https://www.heimstaden.dk/lejebolig/kappelvaenget-12-st-1-8210-aarhus-v/": "2026-10-17T18:40+00:00",
   "https://www.heimstaden.dk/lejebolig/kappelvaenget-12-st-10-8210-aarhus-v/": "2026-11-12T19:12+00:00",
@@ -558,6 +593,7 @@
   "https://www.laros.dk/ledige-lejemal/steen-billes-gade-9-4-aarhus-n-3205": "2026-11-10T15:48+00:00",
   "https://www.laros.dk/ledige-lejemal/sundvej-18-h-4-tv-horsens-1513": "2026-11-04T09:09+00:00",
   "https://www.laros.dk/ledige-lejemal/tage-hansens-gade-23-st-tv-aarhus-c-3171": "2026-10-19T14:33+00:00",
+  "https://www.laros.dk/ledige-lejemal/thomas-nielsens-gade-3-st-tv-aarhus-c-3241": "2026-12-07T16:02+00:00",
   "https://www.laros.dk/ledige-lejemal/tordenskjoldsgade-61-5-1-aarhus-n-3210": "2026-11-12T11:43+00:00",
   "https://www.laros.dk/ledige-lejemal/tove-ditlevsens-gade-38-st-1-risskov-3232": "2026-12-02T18:29+00:00",
   "https://www.laros.dk/ledige-lejemal/ved-amagerbanen-31-c-2-doer-1-koebenhavn-s-3202": "2026-11-06T18:39+00:00",
