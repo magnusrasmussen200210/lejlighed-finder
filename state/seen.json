@@ -1,8 +1,6 @@
 {
  "chat_id": 8718312433,
- "errors": {
-  "Mogens de Linde": 1
- },
+ "errors": {},
  "mail_login_error": true,
  "matches": {
   "https://dacas.dk/lejlighed/strandvejen-10b-1-tv-8000-aarhus-c/": {
@@ -154,6 +152,16 @@
    "site": "Laros",
    "title": "Gebauersgade 2, 3. 3 8000 Aarhus C",
    "washer": true
+  },
+  "https://www.laros.dk/ledige-lejemal/jyllands-alle-9-4-th-aarhus-c-3243": {
+   "applied": null,
+   "area": "Aarhus C",
+   "dishwasher": true,
+   "found": "2026-12-09T14:43+00:00",
+   "mail_to": "info@laros.dk",
+   "site": "Laros",
+   "title": "Jyllands Allé 9, 4. th. 8000 Aarhus C",
+   "washer": null
   },
   "https://www.laros.dk/ledige-lejemal/mejlgade-70-st-tv-aarhus-c-3201": {
    "applied": null,
@@ -599,6 +607,7 @@
   "https://www.laros.dk/ledige-lejemal/ivar-huitfeldts-gade-75-b-kld-aarhus-n-3226": "2026-12-01T23:30+00:00",
   "https://www.laros.dk/ledige-lejemal/jernbanegade-14-b-1-th-hjoerring-3130": "2026-10-19T06:41+00:00",
   "https://www.laros.dk/ledige-lejemal/jordbrovej-18-st-th-aarhus-n-1685": "2026-11-12T11:43+00:00",
+  "https://www.laros.dk/ledige-lejemal/jyllands-alle-9-4-th-aarhus-c-3243": "2026-12-09T14:43+00:00",
   "https://www.laros.dk/ledige-lejemal/kildebjergs-agre-118-bjaeverskov-3175": "2026-10-22T10:32+00:00",
   "https://www.laros.dk/ledige-lejemal/mejlgade-70-st-tv-aarhus-c-3201": "2026-11-05T18:13+00:00",
   "https://www.laros.dk/ledige-lejemal/nordborggade-36-4-tv-aarhus-c-3218": "2026-11-24T14:47+00:00",
@@ -614,6 +623,7 @@
   "https://www.laros.dk/ledige-lejemal/skolegade-4-st-th-horsens-3159": "2026-11-26T08:45+00:00",
   "https://www.laros.dk/ledige-lejemal/soender-alle-34-st-aarhus-c-3225": "2026-12-01T23:30+00:00",
   "https://www.laros.dk/ledige-lejemal/soenderborggade-9-2-tv-aarhus-c-3227": "2026-12-01T23:30+00:00",
+  "https://www.laros.dk/ledige-lejemal/soendervangs-alle-14-a-st-tv-viby-j-3244": "2026-12-09T14:43+00:00",
   "https://www.laros.dk/ledige-lejemal/soendre-ringgade-11-2-th-aarhus-c-3172": "2026-10-20T07:43+00:00",
   "https://www.laros.dk/ledige-lejemal/soendre-ringgade-29-1-th-aarhus-c-3217": "2026-11-22T18:40+00:00",
   "https://www.laros.dk/ledige-lejemal/stadion-all-30-4-tv-aarhus-c-3186": "2026-10-30T13:31+00:00",
