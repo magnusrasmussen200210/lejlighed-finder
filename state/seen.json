@@ -1,8 +1,6 @@
 {
  "chat_id": 8718312433,
- "errors": {
-  "UngdomsboligAarhus": 1
- },
+ "errors": {},
  "mail_login_error": true,
  "matches": {
   "https://dacas.dk/lejlighed/strandvejen-10b-1-tv-8000-aarhus-c/": {
@@ -465,6 +463,7 @@
   "https://ungdomsboligaarhus.dk/lejemaal/45162457/viby%20j/matildelundsvej/2-v%C3%A6relser": "2026-12-12T03:58+00:00",
   "https://ungdomsboligaarhus.dk/lejemaal/46030976/brabrand/karensvej/2-v%C3%A6relser": "2026-12-03T19:54+00:00",
   "https://ungdomsboligaarhus.dk/lejemaal/46030977/brabrand/karensvej/2-v%C3%A6relser": "2026-12-16T03:56+00:00",
+  "https://ungdomsboligaarhus.dk/lejemaal/46326348/brabrand/karen%20blixens%20blvd/1-v%C3%A6relse": "2026-12-18T20:03+00:00",
   "https://ungdomsboligaarhus.dk/lejemaal/47111075/risskov/vejlby%20toften/1-v%C3%A6relse": "2026-11-12T19:12+00:00",
   "https://ungdomsboligaarhus.dk/lejemaal/49150058/tilst/stavnsvej/2-v%C3%A6relser": "2026-11-10T07:40+00:00",
   "https://ungdomsboligaarhus.dk/lejemaal/52223041/tilst/s%C3%B8h%C3%B8jen/2-v%C3%A6relser": "2026-12-08T16:24+00:00",
