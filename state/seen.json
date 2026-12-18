@@ -1,6 +1,8 @@
 {
  "chat_id": 8718312433,
- "errors": {},
+ "errors": {
+  "UngdomsboligAarhus": 1
+ },
  "mail_login_error": true,
  "matches": {
   "https://dacas.dk/lejlighed/strandvejen-10b-1-tv-8000-aarhus-c/": {
@@ -305,6 +307,7 @@
   "https://dacas.dk/lejlighed/mariagervej-23-1-mf-8900-randers/": "2026-10-19T20:11+00:00",
   "https://dacas.dk/lejlighed/marselis-boulevard-129-2-th-8000-aarhus-c/": "2026-10-21T22:16+00:00",
   "https://dacas.dk/lejlighed/mejlgade-101-3-sal-8000-aarhus-c/": "2026-11-12T19:12+00:00",
+  "https://dacas.dk/lejlighed/metheasvej-4-1-sal-6960-hvide-sande/": "2026-12-18T15:38+00:00",
   "https://dacas.dk/lejlighed/moelndalsvej-10-2-tv-9400-noerresundby/": "2026-10-17T18:40+00:00",
   "https://dacas.dk/lejlighed/moelndalsvej-2-3-tv-9400-noerresundby/": "2026-11-10T15:48+00:00",
   "https://dacas.dk/lejlighed/noerrebrogade-84a-st-tv-8930-randers/": "2026-10-19T20:11+00:00",
@@ -386,6 +389,7 @@
   "https://propstep.com/da-DK/bolig/66bf11d08f191864519a713d-thit-jensens-gade-12-2-th": "2026-10-22T10:32+00:00",
   "https://propstep.com/da-DK/bolig/66bf11d18f191864519a7159-thit-jensens-gade-12-8-th": "2026-11-10T15:48+00:00",
   "https://propstep.com/da-DK/bolig/66bf11d38f191864519a716f-thit-jensens-gade-10-2-tv": "2026-12-15T08:35+00:00",
+  "https://propstep.com/da-DK/bolig/66bf11d38f191864519a717c-thit-jensens-gade-10-4-th": "2026-12-18T15:38+00:00",
   "https://propstep.com/da-DK/bolig/66bf11d49468512994e96cf5-thit-jensens-gade-10-5-mf": "2026-10-23T11:32+00:00",
   "https://propstep.com/da-DK/bolig/66bf11d89468512994e96d40-thit-jensens-gade-4-1-mf": "2026-11-02T19:25+00:00",
   "https://propstep.com/da-DK/bolig/66bf11d99468512994e96d4a-thit-jensens-gade-4-3-mf": "2026-12-14T11:02+00:00",
