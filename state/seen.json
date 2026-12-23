@@ -143,6 +143,16 @@
    "title": "Falstersgade 48, 4. th. 8000 Aarhus C",
    "washer": false
   },
+  "https://www.laros.dk/ledige-lejemal/falstersgade-48-4-th-aarhus-c-3255": {
+   "applied": null,
+   "area": "Aarhus C",
+   "dishwasher": true,
+   "found": "2026-12-23T15:04+00:00",
+   "mail_to": "info@laros.dk",
+   "site": "Laros",
+   "title": "Falstersgade 48, 4. th. 8000 Aarhus C",
+   "washer": false
+  },
   "https://www.laros.dk/ledige-lejemal/gebauersgade-2-1-15-aarhus-c-3203": {
    "applied": null,
    "area": "Aarhus C",
@@ -616,6 +626,7 @@
   "https://www.laros.dk/ledige-lejemal/apisvej-32-st-38-tilst-3197": "2026-11-04T17:14+00:00",
   "https://www.laros.dk/ledige-lejemal/apisvej-32-st-6-tilst-3248": "2026-12-14T11:02+00:00",
   "https://www.laros.dk/ledige-lejemal/ballerup-boulevard-11-1-2-skovlunde-3230": "2026-12-01T23:30+00:00",
+  "https://www.laros.dk/ledige-lejemal/ballerup-boulevard-13-3-4-skovlunde-3256": "2026-12-23T15:04+00:00",
   "https://www.laros.dk/ledige-lejemal/ballerup-boulevard-13-4-6-skovlunde-3229": "2026-12-01T23:30+00:00",
   "https://www.laros.dk/ledige-lejemal/brendstrupvej-3-2-tv-aarhus-n-3251": "2026-12-16T03:56+00:00",
   "https://www.laros.dk/ledige-lejemal/carl-blochs-gade-11-5-aarhus-c-3187": "2026-10-30T13:31+00:00",
@@ -626,6 +637,7 @@
   "https://www.laros.dk/ledige-lejemal/f-vestergaards-gade-22-5-vaer-4-aarhus-c-3155": "2026-10-17T18:40+00:00",
   "https://www.laros.dk/ledige-lejemal/falen-36-l-odense-c-1645": "2026-11-06T11:46+00:00",
   "https://www.laros.dk/ledige-lejemal/falstersgade-48-4-th-aarhus-c-3184": "2026-10-26T11:16+00:00",
+  "https://www.laros.dk/ledige-lejemal/falstersgade-48-4-th-aarhus-c-3255": "2026-12-23T15:04+00:00",
   "https://www.laros.dk/ledige-lejemal/falstersgade-50-3-th-aarhus-c-3185": "2026-10-26T11:16+00:00",
   "https://www.laros.dk/ledige-lejemal/filmbyen-34a-hvidovre-3052": "2026-10-30T13:31+00:00",
   "https://www.laros.dk/ledige-lejemal/filmbyen-40a-hvidovre-3162": "2026-10-23T11:32+00:00",
@@ -649,6 +661,7 @@
   "https://www.laros.dk/ledige-lejemal/hvidkloevervej-10-2-th-aarhus-n-3212": "2026-11-17T11:11+00:00",
   "https://www.laros.dk/ledige-lejemal/hvidkloevervej-12-st-th-aarhus-n-3233": "2026-12-02T18:29+00:00",
   "https://www.laros.dk/ledige-lejemal/hvidkloevervej-5-2-tv-aarhus-n-3194": "2026-11-03T16:35+00:00",
+  "https://www.laros.dk/ledige-lejemal/hvidkloevervej-5-st-mf-aarhus-n-3257": "2026-12-23T15:04+00:00",
   "https://www.laros.dk/ledige-lejemal/hvidkloevervej-7-3-th-aarhus-n-3220": "2026-11-25T16:10+00:00",
   "https://www.laros.dk/ledige-lejemal/hvidkloevervej-9-1-tv-aarhus-n-3207": "2026-11-11T08:08+00:00",
   "https://www.laros.dk/ledige-lejemal/ingerslevs-boulevard-24-1-th-aarhus-c-3219": "2026-11-24T14:47+00:00",
