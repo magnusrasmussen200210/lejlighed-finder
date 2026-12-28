@@ -1,6 +1,11 @@
 {
  "chat_id": 8718312433,
- "errors": {},
+ "errors": {
+  "Dansk Administrationscenter": 1,
+  "Henning Poulsen": 1,
+  "Phoenix Home": 1,
+  "Vidar Ejendomme": 1
+ },
  "mail_login_error": true,
  "matches": {
   "https://dacas.dk/lejlighed/strandvejen-10b-1-tv-8000-aarhus-c/": {
