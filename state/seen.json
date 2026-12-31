@@ -3,6 +3,16 @@
  "errors": {},
  "mail_login_error": true,
  "matches": {
+  "https://dacas.dk/lejlighed/jyllands-alle-12-5-tv-8000-aarhus-c/": {
+   "applied": null,
+   "area": "Aarhus C",
+   "dishwasher": null,
+   "found": "2026-12-31T22:20+00:00",
+   "mail_to": "arp@dacas.dk",
+   "site": "Dansk Administrationscenter",
+   "title": "jyllands alle 12 5 tv 8000 aarhus c",
+   "washer": false
+  },
   "https://dacas.dk/lejlighed/laessoeesgade-47-st-tv-8000-aarhus-c/": {
    "applied": null,
    "area": "Frederiksbjerg",
@@ -319,6 +329,7 @@
   "https://dacas.dk/lejlighed/ingersvej-7-st-tv-8220-brabrand/": "2026-10-17T18:40+00:00",
   "https://dacas.dk/lejlighed/jordbrovej-7-st-mf-8200-aarhus-n/": "2026-12-12T03:58+00:00",
   "https://dacas.dk/lejlighed/jordbrovej-9-2-mf-8200-aarhus-n/": "2026-11-03T21:59+00:00",
+  "https://dacas.dk/lejlighed/jyllands-alle-12-5-tv-8000-aarhus-c/": "2026-12-31T22:20+00:00",
   "https://dacas.dk/lejlighed/kirkevej-1-n-st-6960-hvide-sande/": "2026-10-28T19:22+00:00",
   "https://dacas.dk/lejlighed/kraesten-iversens-vej-22-8270-hoejbjerg/": "2026-11-19T23:50+00:00",
   "https://dacas.dk/lejlighed/laessoeesgade-47-st-tv-8000-aarhus-c/": "2026-12-29T19:00+00:00",
